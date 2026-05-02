@@ -1,5 +1,7 @@
 # ⛰️ DAĞHAN-KUT: Ergenekon'dan Hira'ya Epistemik Dönüş
 
+![Banner](assets/banner.png)
+
 > *"Dağın sustuğu yerde gök konuşmaya başlar."*
 
 ## 📜 Proje Hakkında
