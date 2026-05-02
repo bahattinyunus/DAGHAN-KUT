@@ -1,63 +1,80 @@
 # ⛰️ DAĞHAN-KUT: Ergenekon'dan Hira'ya Epistemik Dönüş
 
-![Banner](assets/banner.png)
+> *"Dağın sustuğu yerde gök konuşmaya başlar. Zirve, dikey bir meşruiyet; mağara ise batıni bir rahimdir."*
 
-> *"Dağın sustuğu yerde gök konuşmaya başlar."*
+## 📜 Proje Vizyonu
+**DAĞHAN-KUT**, Türk mitolojisindeki **Kut** (ilahi meşruiyet/kozmik yaşam enerjisi) olgusu ile semavi gelenekteki **İnziva** (mağarada vahiy/epistemik arınma) fenomenini disiplinlerarası bir perspektifle inceleyen yüksek yoğunluklu bir araştırma deposudur. 
 
-## 📜 Proje Hakkında
-**DAĞHAN-KUT**, Türk mitolojisindeki **Kut** (ilahi meşruiyet/yaşam enerjisi) olgusu ile semavi gelenekteki **İnziva** (mağarada vahiy/aydınlanma) fenomenini disiplinlerarası bir perspektifle inceleyen bir araştırma deposudur. Proje, "Dağ"ın dikey yüceliği ile "Mağara"nın batıni (içsel) derinliğini birleştirerek; insanın ilahi olanla kurduğu temasın coğrafi ve ruhsal kodlarını çözer.
-
----
-
-## 🧭 Temel Kavramlar ve Karşılaştırmalı Analiz
-
-### 1. Dağhan ve Kut: Siyasi ve Kozmik Meşruiyet
-Türk kozmolojisinde Dağhan, Oğuz Kağan'ın "Yer"e ve "Gök"e ait unsurları dengeleyen üç büyük oğlundan biridir. 
-*   **Kut'un İntikali:** Kut, rastgele bir güç değil, Tengri tarafından uygun görülen kişiye (Hakan) verilen bir "yönetme lisansı"dır.
-*   **Zirve Fenomeni:** Dağlar, yerin göğe en yakın olduğu, "Gök Tanrı"nın nefesinin hissedildiği kutsal mekanlardır. Kut alan hükümdar, manevi olarak bir "dağ" gibi toplumun koruyucusunun ve merkez direği (Axis Mundi) haline gelir.
-
-### 2. Mağara: Kolektif Hafızadan Bireysel Vahye
-Mağara imgesi, her iki gelenekte de bir **"Yeniden Doğuş"** laboratuvarıdır.
-*   **Ergenekon ve Bozkurt:** Türk destanlarında mağara, bir milletin yok oluştan kurtulup çoğaldığı, demir dağı eriterek tarih sahnesine yeniden çıktığı "rahim"dir. Kolektif bir kurtuluşu temsil eder.
-*   **Hira ve İnziva:** İslam geleneğinde mağara, Hz. Muhammed'in (S.A.V) toplumsal cahiliye gürültüsünden kaçıp mutlak hakikati aradığı sessizlik limanıdır. Burada mağara, bireysel bir arınmanın ve sonrasında gelen evrensel bir tebliğin başlangıç noktasıdır.
-*   **Ortak Mekanizma:** Her iki durumda da mağaraya giriş bir "karanlık/belirsizlik" dönemi, mağaradan çıkış ise bir "nur/aydınlanma/kut" dönemidir.
+Bu proje, "Dağ"ın dikey yüceliği (Gök ile temas) ile "Mağara"nın batıni (içsel) derinliğini birleştirerek; insanın ilahi olanla kurduğu temasın coğrafi, mitolojik ve ruhsal kodlarını çözümlemeyi amaçlar. Ergenekon'un kolektif kurtuluş ruhu ile Hira'nın bireysel aydınlanma nuru arasındaki yapısal benzerlikleri "Epistemik Bir Dönüş" çerçevesinde ele alır.
 
 ---
 
-## 🔍 Araştırma Katmanları (Research Layers)
+## 🏛️ 1. Teorik Çerçeve: Kut ve İnziva Diyalektiği
 
-### 🧩 Ontolojik Katman
-İnsan neden Tanrı ile konuşmak için şehirden uzaklaşır? Sessizliğin, taşın ve toprağın dili; metalik ve kentsel gürültüden neden daha üstündür? 
+### A. Dağhan ve Kut: Siyasi-Kozmik Meşruiyet
+Türk kozmolojisinde Dağhan, Oğuz Kağan'ın "Yer" ve "Gök" dengesini temsil eden kadim mirasının taşıyıcısıdır.
+*   **Kut'un Ontolojisi:** Kut, sadece bir siyasi güç değil, Tengri tarafından hakanın şahsında topluma yansıyan "yönetme lisansı" ve "hayat verici enerji"dir.
+*   **Axis Mundi (Dünya Ekseni):** Dağlar, yerin göğe en yakın olduğu, ilahi nefesin (nefes/spiritus) duyumsandığı kutsal koordinatlardır. Kut alan hükümdar, manevi bir "dağ" gibi toplumun koruyucu şemsiyesi ve merkez direği haline gelir.
 
-### 🏛️ Mitolojik-Siyasi Katman
-*   **Kut** alanın toplumsal sorumluluğu ile **Vahiy** alanın tebliğ yükümlülüğü.
-*   Töre ve Şeriat arasındaki yapısal benzerlikler (İlahi kaynaklı düzen arayışı).
-
-### 🧠 Arketipsel Katman
-Jungyen bir bakış açısıyla; "Dağ" bilinçaltındaki üst-benliği (Süper-ego), "Mağara" ise kolektif bilinçaltının derinliklerini temsil eder. Bu proje, bu iki zıt mekanın nasıl aynı "Kutsal"da birleştiğini sorgular.
-
----
-
-## 📂 Dosya Arşivi ve Yol Haritası
-
-| Dosya Yolu | İçerik Tanımı | Durum |
-| :--- | :--- | :--- |
-| `/mythology/kut-etymology.md` | "Kut" kelimesinin etimolojik ve metafizik kökenleri. | 📝 Tamamlandı |
-| `/theology/hira-process.md` | Hz. Peygamber'in inziva süreci ve manevi hazırlık evreleri. | 📝 Tamamlandı |
-| `/synthesis/mountain-cult.md` | Ötüken'den Cebel-i Nur'a: Kutsal Dağlar haritası. | 📝 Tamamlandı |
-| `/philosophy/the-silence.md` | Sessizliğin epistemolojisi: Mağaradaki konuşma. | 📝 Tamamlandı |
+### B. Mağara: Kolektif Hafızadan Bireysel Vahye
+Mağara, her iki gelenekte de bir **"Yeniden Doğuş"** ve **"Ontolojik Başkalaşım"** laboratuvarıdır.
+*   **Ergenekon Paradigması:** Bir milletin yok oluşun eşiğinden (karanlık), demir dağı eriterek (irade) tarih sahnesine yeniden çıkışı (ışık). Bu, kolektif bir Kut arayışıdır.
+*   **Hira Paradigması:** Toplumsal cahiliye gürültüsünden mutlak sessizliğe kaçış. Bireysel bir arınmanın evrensel bir tebliğe dönüştüğü nokta.
+*   **İzomorfik Yapı:** Mağaraya giriş "fenâ" (yokluk/belirsizlik), mağarada kalış "bekâ" (hazırlık), mağaradan çıkış ise "Kut/Vahiy" (tecelli/aydınlanma) evresidir.
 
 ---
 
-## 💡 Hipotez: "Dağın İçindeki Sır"
-Bu araştırma şunu savunur: Türk töresindeki **"Devlet kurma iradesi"** (Kut) ile İslam'daki **"Ümmet kurma iradesi"** (Vahiy), her ikisi de insanın kendi egosunu bir mağaranın karanlığında terbiye edip, bir dağın yüceliğiyle topluma dönmesiyle başlar. **Kut almak, aslında bir nevi "görev emri"dir.**
+## 🔍 2. Disiplinlerarası Araştırma Katmanları
+
+### 🧩 Ontolojik ve Epistemolojik Katman
+*   **Sessizliğin Dili:** Şehir ve metalik gürültüden arınan zihnin, taşın ve toprağın diliyle kurduğu ünsiyet. 
+*   **Mekan Metafiziği:** Neden vahiy çölde değil de dağda, ovada değil de mağarada gelmiştir? Mekanın insanın bilişsel süreçleri üzerindeki etkisi.
+
+### 🏛️ Mitolojik ve Sosyo-Politik Katman
+*   **Töre ve Şeriat:** İlahi kaynaklı düzen arayışlarının (Kut ve Vahiy) toplumsal yasalara dönüşme süreci.
+*   **Karizmatik Liderlik:** "Kut almış Hakan" ile "Vahiy almış Nebi" figürlerinin toplumu dönüştürme dinamikleri arasındaki paralellikler.
+
+### 🧠 Arketipsel ve Jungyen Katman
+*   **Yükseklik ve Derinlik:** "Dağ" üst-benliği (Süper-ego/İdeal), "Mağara" ise kolektif bilinçaltının rahimsel derinliklerini temsil eder. Bu proje, bu iki zıt arketipin tek bir "Kutsal"da nasıl cem olduğunu sorgular.
 
 ---
 
-## 🤝 Katkı Sağlama
-1.  **Kod Değil, Bilgi:** Bu repoya kod yerine makale, kaynakça, saha araştırması veya mitolojik karşılaştırma ekleyebilirsiniz.
-2.  **Referans:** Bilgilerin mutlaka kadim metinlere (Orhun Yazıtları, Divan-ı Lügat-it Türk, Kur'an-ı Kerim, Hadis kaynakları vb.) dayandırılması esastır.
+## 📂 3. Dosya Mimarisi ve Yol Haritası
+
+| Modül | Dosya Yolu | Araştırma Odak Noktası | Durum |
+| :--- | :--- | :--- | :--- |
+| **Mitoloji** | `/mythology/kut-etymology.md` | Kut kelimesinin etimolojik ve metafizik kökenleri. | ✅ Tamamlandı |
+| **Teoloji** | `/theology/hira-process.md` | Hz. Peygamber'in inziva süreci ve manevi hazırlık evreleri. | ✅ Tamamlandı |
+| **Sentez** | `/synthesis/mountain-cult.md` | Ötüken'den Cebel-i Nur'a: Kutsal Dağlar haritası. | ✅ Tamamlandı |
+| **Felsefe** | `/philosophy/the-silence.md` | Sessizliğin epistemolojisi: Mağaradaki konuşma. | ✅ Tamamlandı |
+| **Arşiv** | `/archive/sources.md` | Kadim metinler ve modern kaynakça. | 🏗️ Hazırlanıyor |
 
 ---
 
-*Bu proje, geçmişin tozlu sayfalarındaki "Kut"u, bugünün "Anlam" arayışına entegre etmek için başlatılmıştır.*
+## 💡 4. Temel Hipotez: "Dağın İçindeki Sır"
+Bu araştırma şunu savunur: Türk töresindeki **"Devlet kurma iradesi"** (Kut) ile İslam'daki **"Ümmet kurma iradesi"** (Vahiy), her ikisi de insanın kendi egosunu bir mağaranın karanlığında terbiye edip, bir dağın yüceliğiyle topluma dönmesiyle başlar. **Kut almak, aslında kişisel bir saadet değil, ağır bir "görev emri"dir.**
+
+---
+
+## 📚 5. Metodoloji ve Kaynaklar
+Araştırmalarımızda şu disiplinlerin metodolojileri harmanlanmaktadır:
+1.  **Filolojik Analiz:** Orhun Yazıtları ve Divan-ı Lügat-it Türk üzerinden kavram takibi.
+2.  **Fenomenolojik Yaklaşım:** Dini tecrübenin mekan ile ilişkisinin incelenmesi.
+3.  **Karşılaştırmalı Mitoloji:** Joseph Campbell ve Mircea Eliade ekseninde evrensel arketiplerin tespiti.
+
+**Temel Referanslar:**
+*   *Orhun Yazıtları (Kül Tigin ve Bilge Kağan)*
+*   *Kur'an-ı Kerim ve Sahih Hadis Kaynakları*
+*   *Türk Mitolojisi (Bahattin Ögel)*
+*   *İslam Felsefesi ve Tasavvuf Klasikleri*
+
+---
+
+## 🤝 Katkı Sağlama Protokolü
+1.  **Akademik Titizlik:** Eklenen bilgiler mutlaka birincil kaynaklara dayandırılmalıdır.
+2.  **Bütüncül Bakış:** Türk kültürü ve İslam inancı arasındaki etkileşimi çatışma değil, "sentez ve derinleşme" odaklı ele alınız.
+3.  **Görsel ve Diyagram:** Mitolojik veya felsefi kavramları görselleştiren modeller (Mermaid şemaları vb.) teşvik edilir.
+
+---
+
+*Bu proje, geçmişin tozlu sayfalarındaki "Kut"u, bugünün "Anlam" arayışına entegre etmek; dağın sessizliğini modern insanın kalbine taşımak için başlatılmıştır.*
