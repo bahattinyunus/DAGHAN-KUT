@@ -1,6 +1,8 @@
 # ⛰️ DAĞHAN-KUT: Ergenekon'dan Hira'ya Epistemik Dönüş
 
-> *"Dağın sustuğu yerde gök konuşmaya başlar. Zirve, dikey bir meşruiyet; mağara ise batıni bir rahimdir."*
+![Banner](assets/banner.png)
+
+> *"Dağın sustuğu yerde gök konuşmaya başlar."*
 
 ## 📜 Proje Vizyonu
 **DAĞHAN-KUT**, Türk mitolojisindeki **Kut** (ilahi meşruiyet/kozmik yaşam enerjisi) olgusu ile semavi gelenekteki **İnziva** (mağarada vahiy/epistemik arınma) fenomenini disiplinlerarası bir perspektifle inceleyen yüksek yoğunluklu bir araştırma deposudur. 
