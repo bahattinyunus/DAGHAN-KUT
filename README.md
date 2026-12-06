@@ -80,3 +80,7 @@ Araştırmalarımızda şu disiplinlerin metodolojileri harmanlanmaktadır:
 ---
 
 *Bu proje, geçmişin tozlu sayfalarındaki "Kut"u, bugünün "Anlam" arayışına entegre etmek; dağın sessizliğini modern insanın kalbine taşımak için başlatılmıştır.*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
